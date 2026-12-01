@@ -1,0 +1,66 @@
+
+/* ========================================
+   UXEVO — BUTTONS
+======================================== */
+
+.button {
+  min-height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 14px 25px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-small);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-align: center;
+  transition:
+    color var(--transition-fast),
+    background var(--transition-fast),
+    border-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+.button span {
+  font-size: 1.1rem;
+  transition: transform var(--transition-fast);
+}
+
+.button:hover span {
+  transform: translateX(4px);
+}
+
+.button-primary {
+  color: #090909;
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.button-primary:hover {
+  background: var(--color-accent-light);
+  border-color: var(--color-accent-light);
+}
+
+.button-outline {
+  color: var(--color-text);
+  background: transparent;
+  border-color: var(--color-border-accent);
+}
+
+.button-outline:hover {
+  color: #080808;
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+@media (max-width: 480px) {
+  .button {
+    width: 100%;
+  }
+}

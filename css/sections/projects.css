@@ -1,0 +1,71 @@
+
+/* ========================================
+   UXEVO — PROJECTS SECTION
+======================================== */
+
+.projects-section {
+  position: relative;
+  padding-top: 45px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 38px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 13px;
+}
+
+.section-heading h2 {
+  font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+}
+
+.section-heading h2 span {
+  color: var(--color-accent);
+}
+
+.section-heading .text-link {
+  flex-shrink: 0;
+  margin-bottom: 8px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.projects-disclaimer {
+  margin-top: 20px;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  text-align: right;
+}
+
+@media (max-width: 850px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .projects-disclaimer {
+    text-align: left;
+    line-height: 1.6;
+  }
+}

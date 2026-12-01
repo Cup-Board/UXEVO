@@ -1,0 +1,90 @@
+
+/* ========================================
+   UXEVO — MAIN STYLESHEET
+======================================== */
+
+@import url("./base/reset.css");
+@import url("./base/variables.css");
+@import url("./base/typography.css");
+
+@import url("./components/header.css");
+@import url("./components/buttons.css");
+@import url("./components/cards.css");
+@import url("./components/footer.css");
+
+@import url("./sections/hero.css");
+@import url("./sections/projects.css");
+@import url("./sections/services.css");
+@import url("./sections/contact.css");
+
+/* ========================================
+   GLOBAL LAYOUT
+======================================== */
+
+.container {
+  width: min(
+    calc(100% - var(--container-padding) * 2),
+    var(--container-width)
+  );
+
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: var(--section-spacing);
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+
+  transition: color var(--transition-fast);
+}
+
+.text-link:hover {
+  color: var(--color-accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --container-padding: 22px;
+    --section-spacing: 80px;
+  }
+}
+
+
+/* ========================================
+   UXEVO — LEGAL CONTENT
+======================================== */
+
+.legal-content {
+  max-width: 850px;
+}
+
+.legal-content > p {
+  margin-bottom: 24px;
+  line-height: 1.8;
+}
+
+.legal-content h2 {
+  margin-top: 45px;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  letter-spacing: -0.025em;
+}
+
+.legal-content a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

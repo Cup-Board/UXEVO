@@ -1,0 +1,73 @@
+
+/* ========================================
+   UXEVO — FOOTER
+======================================== */
+
+.site-footer {
+  padding-top: 55px;
+  background: #050505;
+  border-top: 1px solid var(--color-border);
+}
+
+.footer-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  padding-bottom: 55px;
+}
+
+.footer-brand .brand-name {
+  font-size: 1.65rem;
+}
+
+.footer-main > p {
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.footer-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.footer-contact-link span {
+  font-size: 1.1rem;
+  transition: transform var(--transition-fast);
+}
+
+.footer-contact-link:hover span {
+  transform: translate(3px, -3px);
+}
+
+.footer-bottom {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+}
+
+@media (max-width: 600px) {
+  .footer-main {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-bottom: 35px;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 20px;
+  }
+}
