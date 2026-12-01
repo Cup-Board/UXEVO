@@ -34,7 +34,8 @@
 }
 
 .section-intro {
-  max-width: 320px;
+  flex: 0 1 480px;
+  max-width: 480px;
   margin-bottom: 5px;
   font-size: 0.9rem;
   line-height: 1.8;
