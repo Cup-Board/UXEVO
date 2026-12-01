@@ -230,3 +230,105 @@
     min-height: 600px;
   }
 }
+
+
+/* ========================================
+   UXEVO — CONTACT FORM REFINEMENTS
+======================================== */
+
+/* Etiquetas y campos */
+
+.form-field label span[aria-hidden="true"] {
+  color: var(--color-accent);
+}
+
+.field-optional {
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.field-hint {
+  color: var(--color-text-muted);
+  font-size: 0.76rem;
+  line-height: 1.6;
+}
+
+/* Campos */
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.form-field input:hover,
+.form-field select:hover,
+.form-field textarea:hover {
+  border-color: rgba(197, 161, 110, 0.55);
+}
+
+.form-field input:focus-visible,
+.form-field select:focus-visible,
+.form-field textarea:focus-visible,
+.privacy-consent input:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* Consentimiento */
+
+.privacy-consent {
+  align-items: flex-start;
+}
+
+.privacy-consent input {
+  flex: 0 0 auto;
+  width: 17px;
+  height: 17px;
+}
+
+.privacy-consent label {
+  cursor: pointer;
+}
+
+/* Estado del formulario */
+
+.form-status {
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+
+.form-status:empty {
+  min-height: 0;
+}
+
+/* Botón de envío */
+
+.contact-form button[type="submit"] {
+  width: 100%;
+  justify-content: center;
+}
+
+.contact-form button[type="submit"]:disabled {
+  cursor: wait;
+  opacity: 0.65;
+  transform: none;
+}
+
+/* Adaptación móvil */
+
+@media (max-width: 500px) {
+  .contact-layout {
+    gap: 30px;
+  }
+
+  .contact-form {
+    gap: 20px;
+  }
+
+  .form-field textarea {
+    min-height: 130px;
+  }
+}

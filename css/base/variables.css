@@ -1,14 +1,19 @@
 
 /* ========================================
-   UXEVO — DESIGN TOKENS
+   UXEVO — DESIGN SYSTEM
 ======================================== */
 
 :root {
+  /* ------------------------------------
+     COLORS
+  ------------------------------------ */
 
-  /* COLORS */
   --color-background: #080808;
+  --color-background-soft: #0d0d0d;
+
   --color-surface: #111111;
-  --color-surface-light: #181818;
+  --color-surface-raised: #181818;
+  --color-surface-hover: #202020;
 
   --color-text: #f5f3ef;
   --color-text-secondary: #aaa7a1;
@@ -16,31 +21,115 @@
 
   --color-accent: #c5a16e;
   --color-accent-light: #dfc49b;
+  --color-accent-dark: #92734b;
 
-  --color-border: rgba(255, 255, 255, 0.12);
-  --color-border-accent: rgba(197, 161, 110, 0.4);
+  --color-border: rgba(255, 255, 255, 0.10);
+  --color-border-strong: rgba(255, 255, 255, 0.18);
+  --color-border-accent: rgba(197, 161, 110, 0.38);
 
-  /* TYPOGRAPHY */
-  --font-primary: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --color-success: #8bc99a;
+  --color-error: #e58b8b;
 
-  /* LAYOUT */
+  /* ------------------------------------
+     TYPOGRAPHY
+  ------------------------------------ */
+
+  --font-primary:
+    "Inter",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+
+  --font-mono:
+    "SFMono-Regular",
+    Consolas,
+    monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+
+  /* ------------------------------------
+     LAYOUT
+  ------------------------------------ */
+
   --container-width: 1320px;
   --container-padding: 32px;
 
-  /* SPACING */
+  --header-height: 100px;
+
+  /* ------------------------------------
+     SPACING
+  ------------------------------------ */
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 80px;
+  --space-10: 120px;
+
   --section-spacing: 120px;
 
-  /* EFFECTS */
-  --transition-fast: 200ms ease;
-  --transition-normal: 350ms ease;
+  /* ------------------------------------
+     BORDERS
+  ------------------------------------ */
 
-  --shadow-card:
-    0 15px 40px rgba(0, 0, 0, 0.25);
-
-  /* BORDERS */
   --radius-small: 6px;
   --radius-medium: 12px;
   --radius-large: 20px;
   --radius-pill: 100px;
 
+  /* ------------------------------------
+     SHADOWS
+  ------------------------------------ */
+
+  --shadow-card:
+    0 15px 40px rgba(0, 0, 0, 0.25);
+
+  --shadow-overlay:
+    0 20px 70px rgba(0, 0, 0, 0.45);
+
+  /* ------------------------------------
+     TRANSITIONS
+  ------------------------------------ */
+
+  --transition-fast: 180ms ease;
+  --transition-normal: 300ms ease;
+  --transition-slow: 500ms ease;
+
+  /* ------------------------------------
+     LAYERS
+  ------------------------------------ */
+
+  --z-header: 100;
+  --z-navigation: 200;
+  --z-overlay: 300;
+}
+
+/* ------------------------------------
+   TABLET
+------------------------------------ */
+
+@media (max-width: 900px) {
+  :root {
+    --container-padding: 26px;
+    --section-spacing: 96px;
+  }
+}
+
+/* ------------------------------------
+   MOBILE
+------------------------------------ */
+
+@media (max-width: 600px) {
+  :root {
+    --container-padding: 20px;
+    --section-spacing: 76px;
+  }
 }

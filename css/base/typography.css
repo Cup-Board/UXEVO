@@ -1,54 +1,118 @@
 
 /* ========================================
-   UXEVO — TYPOGRAPHY
+   UXEVO — TYPOGRAPHY SYSTEM
 ======================================== */
 
 body {
-  font-family: var(--font-primary);
-  font-size: 16px;
-  line-height: 1.6;
-  font-weight: 400;
   color: var(--color-text);
   background: var(--color-background);
+
+  font-family: var(--font-primary);
+  font-size: var(--text-base);
+  font-weight: 400;
+  line-height: 1.65;
+
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
 }
+
+/* ------------------------------------
+   HEADINGS
+------------------------------------ */
 
 h1,
 h2,
 h3,
-h4 {
+h4,
+h5,
+h6 {
+  color: var(--color-text);
   font-weight: 600;
-  line-height: 1.1;
+  line-height: 1.12;
   letter-spacing: -0.045em;
+  text-wrap: balance;
 }
 
 h1 {
-  font-size: clamp(3rem, 7vw, 6.5rem);
+  font-size: clamp(2.8rem, 6.5vw, 6rem);
 }
 
 h2 {
-  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  font-size: clamp(2.2rem, 4.5vw, 4.2rem);
 }
 
 h3 {
-  font-size: 1.1rem;
+  font-size: 1.15rem;
 }
+
+h4 {
+  font-size: 1rem;
+}
+
+/* ------------------------------------
+   PARAGRAPHS
+------------------------------------ */
 
 p {
   color: var(--color-text-secondary);
+  text-wrap: pretty;
 }
 
-button,
-a {
-  color: inherit;
+strong {
+  color: var(--color-text);
+  font-weight: 600;
 }
+
+/* ------------------------------------
+   EYEBROW / SECTION LABEL
+------------------------------------ */
 
 .eyebrow {
   display: inline-block;
+
   color: var(--color-accent);
-  font-size: 0.75rem;
+
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.18em;
-  line-height: 1.5;
+  line-height: 1.6;
+
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* ------------------------------------
+   LINKS AND INTERACTIVE TEXT
+------------------------------------ */
+
+a,
+button {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ------------------------------------
+   MOBILE TYPOGRAPHY
+------------------------------------ */
+
+@media (max-width: 600px) {
+  body {
+    font-size: 0.95rem;
+  }
+
+  h1 {
+    letter-spacing: -0.05em;
+  }
+
+  h2 {
+    letter-spacing: -0.04em;
+  }
+
+  .eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.13em;
+  }
 }

@@ -1,25 +1,31 @@
 
 /* ========================================
-   UXEVO — CSS RESET
+   UXEVO — RESET & BASE
 ======================================== */
 
 *,
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+* {
   margin: 0;
-  padding: 0;
 }
 
 html {
-  scroll-behavior: smooth;
+  min-width: 320px;
   scroll-padding-top: 100px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
   min-width: 320px;
   min-height: 100vh;
-  overflow-x: hidden;
+  overflow-x: clip;
+  line-height: 1.5;
 }
 
 img,
@@ -31,11 +37,20 @@ svg {
   max-width: 100%;
 }
 
+img {
+  height: auto;
+}
+
 button,
 input,
 textarea,
 select {
   font: inherit;
+}
+
+button {
+  color: inherit;
+  cursor: pointer;
 }
 
 button,
@@ -48,17 +63,35 @@ a {
   text-decoration: none;
 }
 
-button {
-  border: none;
-  cursor: pointer;
-}
-
 ul,
 ol {
+  padding: 0;
   list-style: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+textarea {
+  resize: vertical;
 }
 
 ::selection {
   color: #080808;
   background: #c5a16e;
+}
+
+/* Accesibilidad: movimiento reducido */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

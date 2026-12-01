@@ -5,125 +5,389 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080808">
-  <meta name="description" content="Explora proyectos conceptuales de diseño web creados por UXEVO.">
-  <title>Proyectos — UXEVO</title>
-  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+
+  <meta
+    name="description"
+    content="Explora los proyectos conceptuales de UXEVO y descubre cómo transformamos ideas en experiencias digitales con identidad."
+  >
+
+  <meta name="robots" content="index, follow">
+
+  <title>Proyectos de diseño web — UXEVO</title>
+
+  <link
+    rel="icon"
+    href="../assets/icons/favicon.svg"
+    type="image/svg+xml"
+  >
+
   <link rel="stylesheet" href="../css/main.css">
   <script src="../js/main.js" defer></script>
 </head>
+
 <body>
 
+  <a class="skip-link" href="#contenido">
+    Saltar al contenido principal
+  </a>
+
+  <!-- HEADER -->
   <header class="site-header">
     <div class="container header-container">
-      <a href="../index.html" class="brand" aria-label="UXEVO - Inicio">
+
+      <a
+        href="../index.html"
+        class="brand"
+        aria-label="UXEVO - Inicio"
+      >
         <span class="brand-name">UXEVO</span>
         <span class="brand-description">AGENCIA DIGITAL</span>
       </a>
-      <button class="menu-toggle" aria-label="Abrir menú de navegación"
-        aria-expanded="false" aria-controls="primary-navigation">
-        <span></span><span></span>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span></span>
+        <span></span>
       </button>
-      <nav class="main-navigation" id="primary-navigation">
+
+      <nav
+        class="main-navigation"
+        id="primary-navigation"
+        aria-label="Navegación principal"
+      >
         <a href="../index.html" class="nav-link">Inicio</a>
         <a href="servicios.html" class="nav-link">Servicios</a>
-        <a href="proyectos.html" class="nav-link active">Proyectos</a>
+
+        <a
+          href="proyectos.html"
+          class="nav-link active"
+          aria-current="page"
+        >
+          Proyectos
+        </a>
+
         <a href="nosotros.html" class="nav-link">Nosotros</a>
         <a href="proceso.html" class="nav-link">Proceso</a>
         <a href="contacto.html" class="nav-link">Contacto</a>
       </nav>
-      <a href="contacto.html" class="header-cta"><span>TRABAJEMOS JUNTOS</span><span>→</span></a>
+
+      <a href="contacto.html" class="header-cta">
+        <span>TRABAJEMOS JUNTOS</span>
+        <span aria-hidden="true">→</span>
+      </a>
+
     </div>
   </header>
 
-  <main>
+
+  <main id="contenido">
+
+    <!-- HERO -->
     <section class="hero-section page-hero">
+
       <div class="hero-background" aria-hidden="true">
-        <div class="hero-orb"></div><div class="hero-lines"></div>
+        <div class="hero-orb"></div>
+        <div class="hero-lines"></div>
       </div>
-      <div class="container hero-content">
-        <span class="eyebrow">NUESTRO TRABAJO</span>
-        <h1>Diseño con intención.<br><span>Resultados con identidad.</span></h1>
-        <p class="hero-description">
-          Cada proyecto es una oportunidad para transformar una idea
-          en una experiencia digital clara y memorable.
-        </p>
+
+      <div class="container hero-layout">
+
+        <div class="hero-copy">
+
+          <span class="eyebrow">NUESTRO TRABAJO</span>
+
+          <h1>
+            Diseño con intención.
+            <span>Resultados con identidad.</span>
+          </h1>
+
+          <p class="hero-description">
+            Cada proyecto comienza con una idea. Nuestro objetivo
+            es convertirla en una experiencia digital clara,
+            funcional y coherente con la identidad de cada negocio.
+          </p>
+
+        </div>
+
+        <aside class="hero-aside" aria-label="Nuestro enfoque">
+
+          <span class="hero-aside-label">
+            LO QUE NOS DEFINE
+          </span>
+
+          <div class="hero-aside-item">
+            <span>01</span>
+            <p>Identidad visual</p>
+          </div>
+
+          <div class="hero-aside-item">
+            <span>02</span>
+            <p>Experiencia de usuario</p>
+          </div>
+
+          <div class="hero-aside-item">
+            <span>03</span>
+            <p>Desarrollo cuidadoso</p>
+          </div>
+
+          <p class="hero-aside-note">
+            Cada detalle tiene una razón de ser.
+          </p>
+
+        </aside>
+
       </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span>EXPLORA LOS PROYECTOS</span>
+        <span></span>
+      </div>
+
     </section>
 
-    <section class="projects-section section">
+
+    <!-- PORTAFOLIO -->
+    <section class="projects-section section" id="proyectos">
+
       <div class="container">
-        <div class="section-heading">
+
+        <div class="section-heading projects-heading">
+
           <div>
-            <span class="eyebrow">PORTAFOLIO</span>
-            <h2>Explora nuestras propuestas<span>.</span></h2>
+            <span class="eyebrow">PORTAFOLIO CONCEPTUAL</span>
+
+            <h2>
+              Ideas que toman
+              <span>forma.</span>
+            </h2>
           </div>
+
+          <p class="section-intro">
+            Una muestra de distintas direcciones visuales y
+            posibilidades de diseño para diferentes tipos de negocio.
+          </p>
+
         </div>
+
 
         <div class="projects-grid">
+
+          <!-- PROYECTO 01 -->
           <article class="project-card">
-            <a href="#proyecto-atelier" class="project-image">
-              <img src="../assets/images/projects/project-01.webp"
-                alt="Concepto de página web para estudio de arquitectura" loading="lazy">
-            </a>
-            <div class="project-info">
-              <div><h3>ATELIER</h3><p>Concepto corporativo</p></div>
-              <span class="project-number">01</span>
+
+            <div class="project-image project-image-one">
+              <img
+                src="../assets/images/projects/project-01.webp"
+                alt="Propuesta visual de una página web para un estudio de arquitectura"
+                loading="lazy"
+                decoding="async"
+                width="1200"
+                height="900"
+              >
             </div>
+
+            <div class="project-info">
+
+              <div>
+                <span class="project-category">
+                  ARQUITECTURA · CONCEPTO CORPORATIVO
+                </span>
+
+                <h3>ATELIER</h3>
+
+                <p>
+                  Una dirección visual sobria que combina
+                  arquitectura, espacio y claridad.
+                </p>
+              </div>
+
+              <span class="project-number" aria-label="Proyecto 1">
+                01
+              </span>
+
+            </div>
+
           </article>
 
+
+          <!-- PROYECTO 02 -->
           <article class="project-card">
-            <a href="#proyecto-elora" class="project-image">
-              <img src="../assets/images/projects/project-02.webp"
-                alt="Concepto de página web para marca de cuidado personal" loading="lazy">
-            </a>
-            <div class="project-info">
-              <div><h3>ÉLORA</h3><p>Concepto de marca</p></div>
-              <span class="project-number">02</span>
+
+            <div class="project-image project-image-two">
+              <img
+                src="../assets/images/projects/project-02.webp"
+                alt="Propuesta visual de una página web para una marca de cuidado personal"
+                loading="lazy"
+                decoding="async"
+                width="1200"
+                height="900"
+              >
             </div>
+
+            <div class="project-info">
+
+              <div>
+                <span class="project-category">
+                  CUIDADO PERSONAL · CONCEPTO DE MARCA
+                </span>
+
+                <h3>ÉLORA</h3>
+
+                <p>
+                  Una experiencia delicada y equilibrada
+                  que transmite personalidad y confianza.
+                </p>
+              </div>
+
+              <span class="project-number" aria-label="Proyecto 2">
+                02
+              </span>
+
+            </div>
+
           </article>
 
+
+          <!-- PROYECTO 03 -->
           <article class="project-card">
-            <a href="#proyecto-monolith" class="project-image">
-              <img src="../assets/images/projects/project-03.webp"
-                alt="Concepto de página web para empresa inmobiliaria" loading="lazy">
-            </a>
-            <div class="project-info">
-              <div><h3>MONOLITH</h3><p>Concepto empresarial</p></div>
-              <span class="project-number">03</span>
+
+            <div class="project-image project-image-three">
+              <img
+                src="../assets/images/projects/project-03.webp"
+                alt="Propuesta visual de una página web para una empresa inmobiliaria"
+                loading="lazy"
+                decoding="async"
+                width="1200"
+                height="900"
+              >
             </div>
+
+            <div class="project-info">
+
+              <div>
+                <span class="project-category">
+                  INMOBILIARIA · CONCEPTO EMPRESARIAL
+                </span>
+
+                <h3>MONOLITH</h3>
+
+                <p>
+                  Una propuesta de presencia digital que
+                  comunica solidez, precisión y profesionalismo.
+                </p>
+              </div>
+
+              <span class="project-number" aria-label="Proyecto 3">
+                03
+              </span>
+
+            </div>
+
           </article>
+
         </div>
 
-        <p class="projects-disclaimer">
-          Estos son proyectos conceptuales de demostración, no trabajos realizados para clientes.
-        </p>
+
+        <div class="projects-footer">
+
+          <p class="projects-disclaimer">
+            Los proyectos mostrados son conceptos de demostración
+            desarrollados para ilustrar nuestras posibilidades de
+            diseño. No representan trabajos realizados para clientes.
+          </p>
+
+        </div>
+
       </div>
+
     </section>
 
+
+    <!-- CONTACTO -->
     <section class="contact-section section">
+
       <div class="container contact-container">
+
         <span class="eyebrow">¿TIENES UNA IDEA?</span>
-        <h2>Podemos diseñar<br><span>la siguiente.</span></h2>
-        <p>Hablemos sobre lo que quieres construir para tu negocio.</p>
-        <a href="contacto.html" class="button button-primary">INICIAR UN PROYECTO →</a>
+
+        <h2>
+          Podemos diseñar
+          <span>la siguiente.</span>
+        </h2>
+
+        <p>
+          Cuéntanos qué necesita tu negocio y exploremos
+          cómo convertirlo en una presencia digital profesional.
+        </p>
+
+        <a
+          href="contacto.html"
+          class="button button-primary"
+        >
+          INICIAR UN PROYECTO
+          <span aria-hidden="true">→</span>
+        </a>
+
       </div>
+
     </section>
+
   </main>
 
+
+  <!-- FOOTER -->
   <footer class="site-footer">
+
     <div class="container">
+
       <div class="footer-main">
-        <a href="../index.html" class="brand footer-brand">
-          <span class="brand-name">UXEVO</span><span class="brand-description">AGENCIA DIGITAL</span>
+
+        <a
+          href="../index.html"
+          class="brand footer-brand"
+          aria-label="UXEVO - Inicio"
+        >
+          <span class="brand-name">UXEVO</span>
+          <span class="brand-description">AGENCIA DIGITAL</span>
         </a>
-        <p>Experiencias digitales.<br>Evolución significativa.</p>
-        <a href="contacto.html" class="footer-contact-link">HABLEMOS ↗</a>
+
+        <p>
+          Experiencias digitales.
+          <br>
+          Evolución significativa.
+        </p>
+
+        <a
+          href="contacto.html"
+          class="footer-contact-link"
+        >
+          HABLEMOS ↗
+        </a>
+
       </div>
+
       <div class="footer-bottom">
-        <span>© <span id="current-year"></span> UXEVO. Todos los derechos reservados.</span>
+
+        <span>
+          © <span id="current-year"></span>
+          UXEVO. Todos los derechos reservados.
+        </span>
+
+        <a href="privacidad.html">
+          PRIVACIDAD
+        </a>
+
         <span>DISEÑADO CON PROPÓSITO.</span>
+
       </div>
+
     </div>
+
   </footer>
 
 </body>

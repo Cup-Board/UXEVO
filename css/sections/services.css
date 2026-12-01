@@ -1,40 +1,175 @@
 
 /* ========================================
-   UXEVO — SERVICES / APPROACH SECTION
+   UXEVO — APPROACH / PHILOSOPHY SECTION
 ======================================== */
 
 .services-section {
   position: relative;
+  overflow: hidden;
   background:
     radial-gradient(
-      ellipse at 50% 50%,
-      rgba(197, 161, 110, 0.035),
-      transparent 65%
-    );
+      ellipse at 12% 45%,
+      rgba(197, 161, 110, 0.045),
+      transparent 45%
+    ),
+    #0a0a0a;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
 }
 
-.services-section .section-heading {
-  margin-bottom: 45px;
-}
-
-.features-grid {
+.approach-layout {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: clamp(55px, 9vw, 140px);
 }
 
-@media (max-width: 1000px) {
-  .features-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+/* INTRODUCCIÓN */
+
+.approach-heading {
+  position: sticky;
+  top: 45px;
+}
+
+.approach-heading .eyebrow {
+  margin-bottom: 24px;
+}
+
+.approach-heading h2 {
+  max-width: 600px;
+  margin-bottom: 25px;
+  font-size: clamp(2.8rem, 5vw, 4.8rem);
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+}
+
+.approach-heading h2 span {
+  display: block;
+  color: var(--color-accent);
+}
+
+.approach-heading > p {
+  max-width: 470px;
+  margin-bottom: 30px;
+  font-size: 0.98rem;
+  line-height: 1.85;
+}
+
+.approach-heading .text-link {
+  margin-top: 5px;
+}
+
+/* LISTA DE PRINCIPIOS */
+
+.approach-list {
+  border-top: 1px solid var(--color-border);
+}
+
+.approach-item {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 25px;
+  align-items: start;
+  gap: 18px;
+  padding: 27px 0;
+  border-bottom: 1px solid var(--color-border);
+  transition:
+    padding var(--transition-normal),
+    border-color var(--transition-normal);
+}
+
+.approach-item:hover {
+  padding-inline: 10px;
+  border-color: var(--color-border-accent);
+}
+
+.approach-number {
+  padding-top: 4px;
+  color: var(--color-accent);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.approach-item h3 {
+  margin-bottom: 10px;
+  color: var(--color-text);
+  font-size: 1.08rem;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+.approach-item p {
+  max-width: 440px;
+  font-size: 0.88rem;
+  line-height: 1.75;
+}
+
+.approach-symbol {
+  padding-top: 1px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  transition:
+    color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.approach-item:hover .approach-symbol {
+  color: var(--color-accent);
+  transform: translate(3px, -3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .approach-layout {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .approach-heading {
+    position: static;
+  }
+
+  .approach-heading h2 {
+    max-width: 700px;
+  }
+
+  .approach-heading > p {
+    max-width: 650px;
   }
 }
 
 @media (max-width: 550px) {
-  .features-grid {
-    grid-template-columns: 1fr;
+  .approach-layout {
+    gap: 38px;
   }
 
-  .feature-card {
-    padding: 25px;
+  .approach-heading h2 {
+    font-size: clamp(2.55rem, 11vw, 3.6rem);
+  }
+
+  .approach-item {
+    grid-template-columns: 30px minmax(0, 1fr) 18px;
+    gap: 12px;
+    padding: 23px 0;
+  }
+
+  .approach-item:hover {
+    padding-inline: 0;
+  }
+
+  .approach-item h3 {
+    font-size: 1rem;
+  }
+
+  .approach-item p {
+    font-size: 0.84rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .approach-item,
+  .approach-symbol {
+    transition: none;
   }
 }

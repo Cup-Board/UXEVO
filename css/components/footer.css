@@ -4,70 +4,137 @@
 ======================================== */
 
 .site-footer {
-  padding-top: 55px;
+  position: relative;
+
+  padding-top: 65px;
+
   background: #050505;
+
   border-top: 1px solid var(--color-border);
 }
 
+/* ========================================
+   MAIN FOOTER
+======================================== */
+
 .footer-main {
-  display: flex;
+  display: grid;
+
+  grid-template-columns: 1fr 1fr auto;
   align-items: center;
-  justify-content: space-between;
+
   gap: 35px;
-  padding-bottom: 55px;
+
+  padding-bottom: 60px;
+}
+
+/* BRAND */
+
+.footer-brand {
+  width: fit-content;
 }
 
 .footer-brand .brand-name {
-  font-size: 1.65rem;
+  font-size: 1.7rem;
 }
 
+.footer-brand .brand-description {
+  font-size: 0.52rem;
+}
+
+/* TAGLINE */
+
 .footer-main > p {
-  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+
+  font-size: 0.88rem;
   line-height: 1.8;
 }
+
+/* CONTACT LINK */
 
 .footer-contact-link {
   display: inline-flex;
   align-items: center;
+
   gap: 12px;
+
   color: var(--color-accent);
-  font-size: 0.75rem;
+
+  font-size: 0.72rem;
   font-weight: 700;
+
   letter-spacing: 0.1em;
+
+  transition: color var(--transition-fast);
 }
 
 .footer-contact-link span {
-  font-size: 1.1rem;
+  font-size: 1.05rem;
+
   transition: transform var(--transition-fast);
+}
+
+.footer-contact-link:hover {
+  color: var(--color-accent-light);
 }
 
 .footer-contact-link:hover span {
   transform: translate(3px, -3px);
 }
 
+/* ========================================
+   FOOTER BOTTOM
+======================================== */
+
 .footer-bottom {
-  min-height: 65px;
+  min-height: 70px;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
+
   gap: 20px;
+
   border-top: 1px solid var(--color-border);
+
   color: var(--color-text-muted);
-  font-size: 0.68rem;
-  letter-spacing: 0.06em;
+
+  font-size: 0.67rem;
+  letter-spacing: 0.055em;
 }
 
-@media (max-width: 600px) {
+.footer-bottom span {
+  line-height: 1.6;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 700px) {
+  .site-footer {
+    padding-top: 45px;
+  }
+
   .footer-main {
+    grid-template-columns: 1fr;
     align-items: flex-start;
-    flex-direction: column;
-    padding-bottom: 35px;
+
+    gap: 24px;
+
+    padding-bottom: 38px;
   }
 
   .footer-bottom {
+    min-height: auto;
+
     align-items: flex-start;
     flex-direction: column;
     justify-content: center;
-    padding-block: 20px;
+
+    gap: 10px;
+
+    padding-block: 22px;
   }
 }

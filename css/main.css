@@ -26,7 +26,6 @@
     calc(100% - var(--container-padding) * 2),
     var(--container-width)
   );
-
   margin-inline: auto;
 }
 
@@ -38,11 +37,9 @@
   display: inline-flex;
   align-items: center;
   gap: 12px;
-
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.08em;
-
   transition: color var(--transition-fast);
 }
 
@@ -55,16 +52,31 @@
   outline-offset: 4px;
 }
 
-@media (max-width: 768px) {
-  :root {
-    --container-padding: 22px;
-    --section-spacing: 80px;
-  }
+/* ========================================
+   ACCESSIBILITY — SKIP LINK
+======================================== */
+
+.skip-link {
+  position: fixed;
+  z-index: 1000;
+  top: 12px;
+  left: 12px;
+  padding: 12px 18px;
+  color: #080808;
+  background: var(--color-accent);
+  border-radius: var(--radius-small);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transform: translateY(-160%);
+  transition: transform var(--transition-fast);
 }
 
+.skip-link:focus {
+  transform: translateY(0);
+}
 
 /* ========================================
-   UXEVO — LEGAL CONTENT
+   LEGAL CONTENT
 ======================================== */
 
 .legal-content {
@@ -87,4 +99,26 @@
   color: var(--color-accent);
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+/* ========================================
+   RESPONSIVE GLOBAL
+======================================== */
+
+@media (max-width: 768px) {
+  :root {
+    --container-padding: 22px;
+    --section-spacing: 85px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
